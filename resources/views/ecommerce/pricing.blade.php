@@ -1,0 +1,152 @@
+@extends('layouts.simple.master')
+
+@section('css')
+@endsection
+
+@section('breadcrumb-title')
+    <h4>Pricing</h4>
+@endsection
+
+@section('breadcrumb-items')
+    <li class="breadcrumb-item f-w-400">Ecommerce</li>
+    <li class="breadcrumb-item f-w-400 active">Pricing</li>
+@endsection
+
+@section('main_content')
+    <!-- Container-fluid starts-->
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-sm-12">
+                <div class="card">
+                    <div class="card-header">
+                        <h4>Become member</h4>
+                    </div>
+                    <div class="card-body pricing-content">
+                        <div class="row pricing-col gy-4">
+                            <div class="col-lg-3 col-sm-6">
+                                <div class="pricingtable">
+                                    <div class="pricingtable-header">
+                                        <h4 class="title">Standard</h4>
+                                    </div>
+                                    <div class="price-value"><span class="currency">$</span><span
+                                            class="amount">10</span><span class="duration">/mo</span></div>
+                                    <ul class="pricing-content">
+                                        <li>50GB Disk Space</li>
+                                        <li>50 Email Accounts</li>
+                                        <li>Maintenance</li>
+                                        <li>15 Subdomains</li>
+                                    </ul>
+                                    <div class="pricingtable-signup"><a class="btn btn-primary btn-lg" href="#">Sign
+                                            Up</a></div>
+                                </div>
+                            </div>
+                            <div class="col-lg-3 col-sm-6 dark-pricingtable">
+                                <div class="pricingtable">
+                                    <div class="pricingtable-header">
+                                        <h4 class="title">Premium</h4>
+                                    </div>
+                                    <div class="price-value"><span class="currency">$</span><span
+                                            class="amount">20</span><span class="duration">/mo</span></div>
+                                    <ul class="pricing-content">
+                                        <li>10% on all product</li>
+                                        <li>50 Email Accounts</li>
+                                        <li>Maintenance</li>
+                                        <li>15 Subdomains</li>
+                                    </ul>
+                                    <div class="pricingtable-signup"><a class="btn btn-primary btn-lg" href="#">Sign
+                                            Up</a></div>
+                                </div>
+                            </div>
+                            <div class="col-lg-3 col-sm-6">
+                                <div class="pricingtable">
+                                    <div class="pricingtable-header">
+                                        <h4 class="title">Auther pack</h4>
+                                    </div>
+                                    <div class="price-value"><span class="currency">$</span><span
+                                            class="amount">50</span><span class="duration">/mo</span></div>
+                                    <ul class="pricing-content">
+                                        <li>Upload 50 product</li>
+                                        <li>50 Email Accounts</li>
+                                        <li>Maintenance</li>
+                                        <li>15 Subdomains</li>
+                                    </ul>
+                                    <div class="pricingtable-signup"><a class="btn btn-primary btn-lg" href="#">Sign
+                                            Up</a></div>
+                                </div>
+                            </div>
+                            <div class="col-lg-3 col-sm-6">
+                                <div class="pricingtable">
+                                    <div class="pricingtable-header">
+                                        <h4 class="title">Auther pack</h4>
+                                    </div>
+                                    <div class="price-value"><span class="currency">$</span><span
+                                            class="amount">50</span><span class="duration">/mo</span></div>
+                                    <ul class="pricing-content">
+                                        <li>Upload 50 product</li>
+                                        <li>50 Email Accounts</li>
+                                        <li>Maintenance</li>
+                                        <li>15 Subdomains</li>
+                                    </ul>
+                                    <div class="pricingtable-signup"><a class="btn btn-primary btn-lg" href="#">Sign
+                                            Up</a></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-header">
+                        <h4>Simple Pricing Card</h4>
+                    </div>
+                    <div class="card-body pricing-content">
+                        <div class="row g-sm-4 g-3">
+                            <div class="col-lg-3 col-sm-6 box-col-3">
+                                <div class="card text-center pricing-simple">
+                                    <div class="card-body">
+                                        <h4>Standard</h4>
+                                        <h5>$15</h5>
+                                        <h6 class="mb-0">Standard Plan</h6>
+                                    </div><a class="btn btn-lg btn-primary btn-block" href="#">Purchase</a>
+                                </div>
+                            </div>
+                            <div class="col-lg-3 col-sm-6 box-col-3">
+                                <div class="card text-center pricing-simple">
+                                    <div class="card-body">
+                                        <h4>Business</h4>
+                                        <h5>$25</h5>
+                                        <h6 class="mb-0">Business Plan</h6>
+                                    </div><a class="btn btn-lg btn-primary btn-block" href="#">Purchase</a>
+                                </div>
+                            </div>
+                            <div class="col-lg-3 col-sm-6 box-col-3">
+                                <div class="card text-center pricing-simple">
+                                    <div class="card-body">
+                                        <h4>Premium</h4>
+                                        <h5>$35</h5>
+                                        <h6 class="mb-0">Premium Plan</h6>
+                                    </div><a class="btn btn-lg btn-primary btn-block" href="#">Purchase</a>
+                                </div>
+                            </div>
+                            <div class="col-lg-3 col-sm-6 box-col-3">
+                                <div class="card text-center pricing-simple">
+                                    <div class="card-body">
+                                        <h4>Extra</h4>
+                                        <h5>$45</h5>
+                                        <h6 class="mb-0">Extra Plan</h6>
+                                    </div><a class="btn btn-lg btn-primary btn-block" href="#">Purchase</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Container-fluid Ends-->
+@endsection
+
+@section('scripts')
+    <script src="{{ asset('assets/js/counter/jquery.waypoints.min.js') }}"></script>
+    <script src="{{ asset('assets/js/counter/jquery.counterup.min.js') }}"></script>
+    <script src="{{ asset('assets/js/counter/counter-custom.js') }}"></script>
+@endsection

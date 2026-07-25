@@ -1,0 +1,502 @@
+- var landing_sticky        = true;
+- var wow                   = true;
+- var animate               = true;
+- var tooltip               = true;
+- var page_wow              = true;
+- var jarallax_libs         = true;
+- var landing_icon          = true;
+- var slick                 = true;
+- var landing_slider        = true;
+- var landing_font          = true;
+doctype html
+html(lang='en')
+  include ../../components/landing-header
+  body.landing-page
+    include ../../components/taptop
+    // page-wrapper Start
+    div.landing-page
+      // Page Body Start            
+      .landing-home
+        .paginacontainer
+          .progress-wrap
+            svg.progress-circle.svg-content(width='100%' height='100%' viewbox='-1 -1 102 102')
+              path(d='M50,1 a49,49 0 0,1 0,98 a49,49 0 0,1 0,-98')
+
+        .container-fluid
+          .sticky-header
+            header                        
+              nav#sidebar-menu.navbar.navbar-b.navbar-dark.navbar-trans.navbar-expand-xl.fixed-top.nav-padding
+                a.navbar-brand.p-0(href='#')
+                  img.img-fluid(src='../assets/images/landing/landing_logo.png', alt='')
+                button.navbar-toggler.navabr_btn-set.custom_nav(type='button', data-bs-toggle='collapse', data-bs-target='#navbarDefault', aria-controls='navbarDefault', aria-expanded='false', aria-label='Toggle navigation')
+                  span
+                  span
+                  span
+                #navbarDefault.navbar-collapse.justify-content-center.collapse.hidenav(style='')
+                  ul.navbar-nav.navbar_nav_modify#scroll-spy
+                    li.nav-item
+                      a.nav-link(href='#home') Home
+                    li.nav-item
+                      a.nav-link(href='#applications') Applications
+                    li.nav-item
+                      a.nav-link(href='#frameworks') Frameworks
+                    li.nav-item 
+                      a.nav-link(href='#feature') Core Feature
+                    li.nav-item
+                      a.nav-link(href='https://docs.pixelstrap.net/laravel/lagos/' target="_blank") Documentation
+                    li.nav-item
+                      a.nav-link(href="https://docs.google.com/forms/d/e/1FAIpQLSe6hKUXw_By-pg7yabL0FxoTM02ZPTxoXy8PE3yboRuUCuyeA/viewform" target="_blank") Hire Us
+                .buy-btn
+                  a.nav-link.js-scroll(href='https://www.pixelstrap.com/category/admin-templates' target="_blank") Purchase Now
+        //home-section-start
+        section#home.landing-banner
+          .container-fluid.fluid-space.h-100
+            .row.h-100
+              .col-12.col-lg-5.home-left.order-1.order-lg-0
+                  .landing-title.text-center.text-lg-start
+                      h5.sub-title.font-primary
+                        img.html-gif.img-fluid.img-32(src="../assets/images/landing/check.gif", alt="")
+                        | Kick Start Your Project using    
+                      h2.header-title 
+                          | Lagos-Multipurpose    
+                          span.gradient-1 Laravel Admin
+                          | &nbsp; Dashboard Template 
+                      p.mx-0 Lagos is Perfect Admin template for any business. it has all features and modules to create your amazing C-panel. this template for selling Default, Ecommerce etc......  
+                      .d-flex.gap-3.justify-content-center.justify-content-lg-start
+                        a.btn.btn-primary.doc-btn.d-flex.align-items-center(href="https://docs.pixelstrap.net/laravel/lagos/" target="_blank")
+                          svg.svg-w-25.me-2
+                            use(href='../assets/svg/icon-sprite.svg#fill-layout')
+                          | Documentation
+                        a.btn.btn-light.html-btn(href='https://larathemes.pixelstrap.com/lagos/admin/default-dashboard' target="_blank")
+                          img.img-fluid(src='../assets/images/landing/icon/laravel/laravel.png' alt='')
+              .col-12.col-lg-7.home-right
+                  .landing-image
+                      img.img-fluid.home-img(src="../assets/images/landing/home.png", alt="")
+                      ul.animate-img
+                        li.right-img
+                          img.img-fluid(src="../assets/images/landing/overview.png", alt="")
+                        li.left-img
+                          img.img-fluid(src="../assets/images/landing/product.png", alt="")
+                        li.sub-title 
+                          span Fantastic
+                        li.arrow-decore
+                          img(src='../assets/images/landing/arrow.png' alt='')
+                        li.outline-text
+                          h2 2+ Dashboard
+      //home-section-end
+      section.section-space.lagos-demo-section.layout.overflow-hidden
+        .container-fluid
+          .title
+            h5.sub-title.mb-0 Popular & Sleek Design Assortment
+            h2 Creative Admin layouts
+            p We comes up with most creative and useful main general Purpose Dashboard Template
+        .container-fluid.fluid-space
+          .row.demo-imgs.g-xl-5.g-sm-3
+            .col-lg-4.col-sm-6.demo-content.fadeInUp.wow
+              .lagos-demo-img
+                .overflow-hidden
+                  a(href="https://larathemes.pixelstrap.com/lagos/admin/default-dashboard" target="_blank")
+                    img.img-fluid(src="../assets/images/landing/layout-images/1.jpg" alt="default") 
+              .title-wrapper
+                  h3.theme-name.mb-0 
+                    a(href="https://larathemes.pixelstrap.com/lagos/admin/default-dashboard") Default dashboard 
+            .col-lg-4.col-sm-6.demo-content.fadeInUp.wow
+              .lagos-demo-img
+                .overflow-hidden
+                  a(href="https://larathemes.pixelstrap.com/lagos/admin/ecommerce-dashboard" target="_blank")
+                    img.img-fluid(src="../assets/images/landing/layout-images/2.jpg" alt="E-Commerce")
+              .title-wrapper
+                  h3.theme-name.mb-0 
+                    a(href="https://larathemes.pixelstrap.com/lagos/admin/ecommerce-dashboard") E-Commerce dashboard 
+            .col-lg-4.col-sm-6.demo-content.mx-auto.fadeInUp.wow
+              .lagos-demo-img
+                .overflow-hidden
+                  a(href="https://larathemes.pixelstrap.com/lagos/admin/general-widget" target="_blank")
+                    img.img-fluid(src="../assets/images/landing/layout-images/3.jpg" alt="general-widget")
+              .title-wrapper
+                  h3.theme-name.mb-0 
+                    a(href="https://larathemes.pixelstrap.com/lagos/admin/general-widget") General widget
+
+      section#applications.section-space.app-section.overflow-hidden.bg-white
+        .container-fluid
+          .title
+            h5.sub-title Trending & Clean Design Collection
+            h2 Fast & powerful Applications 
+            p Lagos admin template provides 3 workable application and designs of other applications.   
+        .container.demo-section
+          .row.demo-block
+            .col-lg-4.col-sm-6.wow.pulse
+              .demo-box
+                .img-wrraper
+                  a(href="https://larathemes.pixelstrap.com/lagos/admin/project-list" target="_blank")
+                    img.img-fluid(src="../assets/images/landing/application/10.jpg" alt="")
+                .demo-detail
+                  .demo-title
+                    a.btn.btn-primary(href="https://larathemes.pixelstrap.com/lagos/admin/project-list" target="_blank") Project
+            .col-lg-4.col-sm-6.wow.pulse
+              .demo-box
+                .img-wrraper
+                  a(href="https://larathemes.pixelstrap.com/lagos/admin/faq" target="_blank")
+                    img.img-fluid(src="../assets/images/landing/application/8.jpg" alt="")
+                .demo-detail
+                  .demo-title
+                    a.btn.btn-primary(href="https://larathemes.pixelstrap.com/lagos/admin/faq" target="_blank") Faq
+            .col-lg-4.col-sm-6.wow.pulse
+              .demo-box
+                .img-wrraper
+                  a(href="https://larathemes.pixelstrap.com/lagos/admin/social-app" target="_blank")
+                    img.img-fluid(src="../assets/images/landing/application/1.jpg" alt="")
+                .demo-detail
+                  .demo-title
+                    a.btn.btn-primary(href="https://larathemes.pixelstrap.com/lagos/admin/social-app" target="_blank") Social App
+            .col-lg-4.col-sm-6.wow.pulse 
+              .demo-box
+                .img-wrraper
+                  a(href='https://larathemes.pixelstrap.com/lagos/admin/to-do' target="_blank")
+                    img.img-fluid(src="../assets/images/landing/application/5.jpg" alt="")
+                .demo-detail
+                  .demo-title
+                    a.btn.btn-primary(href="https://larathemes.pixelstrap.com/lagos/admin/to-do" target="_blank") To-Do
+            .col-lg-4.col-sm-6.wow.pulse
+              .demo-box
+                .img-wrraper
+                  a(href="https://larathemes.pixelstrap.com/lagos/admin/knowledgebase" target="_blank")
+                    img.img-fluid(src="../assets/images/landing/application/2.jpg" alt="")
+                .demo-detail
+                  .demo-title
+                    a.btn.btn-primary(href="https://larathemes.pixelstrap.com/lagos/admin/knowledgebase" target="_blank") Knowledgebase
+            .col-lg-4.col-sm-6.wow.pulse
+              .demo-box
+                .img-wrraper
+                  a(href="https://larathemes.pixelstrap.com/lagos/admin/file-manager" target="_blank")
+                    img.img-fluid(src="../assets/images/landing/application/9.jpg" alt="")
+                .demo-detail
+                  .demo-title
+                    a.btn.btn-primary(href="https://larathemes.pixelstrap.com/lagos/admin/file-manager" target="_blank") File Manager
+            .col-lg-4.col-sm-6.wow.pulse
+              .demo-box
+                .img-wrraper
+                  a(href="https://larathemes.pixelstrap.com/lagos/admin/products" target="_blank")
+                    img.img-fluid(src="../assets/images/landing/application/7.jpg" alt="")
+                .demo-detail
+                  .demo-title
+                    a.btn.btn-primary(href="https://larathemes.pixelstrap.com/lagos/admin/products" target="_blank") Ecommerce
+            .col-lg-4.col-sm-6.wow.pulse
+              .demo-box
+                .img-wrraper
+                  a(href="https://larathemes.pixelstrap.com/lagos/admin/contacts" target="_blank")
+                    img.img-fluid(src="../assets/images/landing/application/11.jpg" alt="")
+                .demo-detail
+                  .demo-title
+                    a.btn.btn-primary(href="https://larathemes.pixelstrap.com/lagos/admin/contacts" target="_blank") Contacts
+            .col-lg-4.col-sm-6.wow.pulse
+              .demo-box
+                .img-wrraper
+                  a(href="https://larathemes.pixelstrap.com/lagos/admin/chat-private" target="_blank") 
+                    img.img-fluid(src="../assets/images/landing/application/12.jpg" alt="")
+                .demo-detail 
+                  .demo-title    
+                    a.btn.btn-primary(href="https://larathemes.pixelstrap.com/lagos/admin/chat-private" target="_blank") Chat
+            .col-lg-4.col-sm-6.wow.pulse
+              .demo-box
+                .img-wrraper
+                  a(href='https://larathemes.pixelstrap.com/lagos/admin/support-ticket' target="_blank")
+                    img.img-fluid(src="../assets/images/landing/application/3.jpg" alt="")
+                .demo-detail
+                  .demo-title
+                    a.btn.btn-primary(href="https://larathemes.pixelstrap.com/lagos/admin/support-ticket" target="_blank") Support Ticket
+            .col-lg-4.col-sm-6.wow.pulse
+              .demo-box
+                .img-wrraper
+                  a(href="https://larathemes.pixelstrap.com/lagos/admin/letter-box" target="_blank")
+                    img.img-fluid(src="../assets/images/landing/application/4.jpg" alt="")
+                .demo-detail
+                  .demo-title
+                    a.btn.btn-primary(href="https://larathemes.pixelstrap.com/lagos/admin/letter-box" target="_blank") Letter Box
+            .col-lg-4.col-sm-6.wow.pulse
+              .demo-box
+                .img-wrraper
+                  a(href="https://larathemes.pixelstrap.com/lagos/admin/job-cards-view" target="_blank")
+                    img.img-fluid(src="../assets/images/landing/application/6.jpg" alt="")
+                .demo-detail
+                  .demo-title
+                    a.btn.btn-primary(href="https://larathemes.pixelstrap.com/lagos/admin/job-cards-view" target="_blank") Job Search  
+      section#frameworks.section-space.framework-section.overflow-hidden
+        .container
+          .title
+            h5.sub-title.lh-1 10+ frameworks available
+            h2 Latest Evolutions in Different Frameworks
+            p Various Editions of the Lagos Admin Template Available in Laravel
+        .container
+            .col-sm-12 
+              #myTabContent.tab-content
+                #html.tab-pane.fade.show.active(role='tabpanel' aria-labelledby='html-tab')
+                  .row.g-xxl-5.g-4
+                    .col-xxl-4.col-md-6.slideInUp.wow
+                      .framework-box
+                        .frame-icon 
+                          img(src="../assets/images/landing/icon/laravel/laravel.png", alt="")
+                        .frame-details
+                          h5 Laravel 11
+                          p.f-light For all additional libraries, including Lumen, only the latest major release receives bug fixes
+                    .col-xxl-4.col-md-6.slideInUp.wow
+                      .framework-box
+                        .frame-icon 
+                          img(src="../assets/images/landing/icon/laravel/bootstrap.png", alt="")
+                        .frame-details
+                          h5 Bootstrap 5x
+                          p.f-light To make designing simpler we have used bootstrap, which provides pre-made classes with styles attached to it.
+                    .col-xxl-4.col-md-6.slideInUp.wow
+                      .framework-box
+                        .frame-icon 
+                          img(src="../assets/images/landing/icon/laravel/css.png", alt="")
+                        .frame-details
+                          h5 CSS
+                          p.f-light Along with the bootstrap css, It was necessary to use css files to implement functionalities along with scss files.
+                    .col-xxl-4.col-md-6.slideInUp.wow 
+                      .framework-box
+                        .frame-icon 
+                          img(src="../assets/images/landing/icon/laravel/sass.png", alt="")
+                        .frame-details
+                          h5 Sass
+                          p.f-light We have used sass. It allows us to use things like variables , inline imports and many other things.
+                    .col-xxl-4.col-md-6.slideInUp.wow
+                      .framework-box
+                        .frame-icon 
+                          img(src="../assets/images/landing/icon/laravel/blade.png", alt="")
+                        .frame-details
+                          h5 Blade
+                          p.f-light Blade is the simple, yet powerful templating engine provided with Laravel. popular PHP templating engines
+                    .col-xxl-4.col-md-6.slideInUp.wow 
+                      .framework-box
+                        .frame-icon 
+                          img(src="../assets/images/landing/icon/laravel/nojquery.png", alt="")
+                        .frame-details
+                          h5 Jquery
+                          p.f-light While creating your custom website you might need small components like range sliders, buttons etc.
+                    .col-xxl-4.col-md-6.slideInUp.wow 
+                      .framework-box
+                        .frame-icon 
+                          img(src="../assets/images/landing/icon/laravel/layout.png", alt="")
+                        .frame-details
+                          h5 layouts
+                          p.f-lightChartist Considering multiple uses for our theme, many type of settings have been used to create multiple page layouts.
+                    .col-xxl-4.col-md-6.slideInUp.wow 
+                      .framework-box
+                        .frame-icon 
+                          img(src="../assets/images/landing/icon/laravel/npm.png", alt="")
+                        .frame-details
+                          h5 NPM
+                          p.f-light a package manager and a software register but it's also a place where developers can find code packages. 
+                    .col-xxl-4.col-md-6.slideInUp.wow 
+                      .framework-box
+                        .frame-icon 
+                          img(src="../assets/images/landing/icon/laravel/vite.png", alt="")
+                        .frame-details.slideInUp.wow
+                          h5 Vite
+                          p.f-light a modern frontend build tool that provides an extremely fast development and bundles your code for production
+                    .col-xxl-4.col-md-6.slideInUp.wow 
+                      .framework-box
+                        .frame-icon 
+                          img(src="../assets/images/landing/icon/laravel/forms.png", alt="")
+                        .frame-details
+                          h5 Forms
+                          p.f-light Many forms styles and functionalities related to it has been included in this theme.
+                    .col-xxl-4.col-md-6.slideInUp.wow 
+                      .framework-box
+                        .frame-icon 
+                          img(src="../assets/images/landing/icon/laravel/table.png", alt="")
+                        .frame-details.slideInUp.wow
+                          h5 Tables
+                          p.f-light We need a way to display table, and to do that we have included tables, and customization options for them as well.
+                    .col-xxl-4.col-md-6.slideInUp.wow
+                      .framework-box
+                        .frame-icon 
+                          img(src="../assets/images/landing/icon/laravel/uikits.png", alt="")
+                        .frame-details
+                          h5 UI Kites
+                          p.f-light It doesn't end here, explore the theme and discovery many amazing applications inside it.
+
+    
+      section.section-space.boxed.customer-support.overflow-hidden 
+        .container 
+          .col-xxl-12
+            .row.customer-wrap
+              .col-md-3.col-6.zoomIn.wow
+                .customer-wrapper
+                  .customer-box 
+                    img(src="../assets/images/landing/customers/1.svg", alt="")
+                    h6.f-light.mb-0.mt-2 178+ creative pages
+              .col-md-3.col-6.zoomIn.wow
+                .customer-wrapper
+                  .customer-box 
+                    img(src="../assets/images/landing/customers/2.svg", alt="")
+                    h6.f-light.mb-0.mt-2 Email templates
+              .col-md-3.col-6.zoomIn.wow
+                .customer-wrapper
+                  .customer-box 
+                    img(src="../assets/images/landing/customers/3.svg", alt="")
+                    h6.f-light.mb-0.mt-2 Super easy to deploy
+              .col-md-3.col-6.zoomIn.wow
+                .customer-wrapper
+                  .customer-box 
+                    img(src="../assets/images/landing/customers/4.svg", alt="")
+                    h6.f-light.mb-0.mt-2 Customer 24*7Support
+              .line.zoomIn.wow  
+                img.img-fluid(src="../assets/images/landing/customers/line.png", alt="")
+      section#feature.section-space.feature-section.overflow-hidden 
+        .container-fluid
+          .title
+            h5.sub-title Why you choose Lagos
+            h2 Presenting our Fundamental Attributes
+            p Discover myriad incredible features in Lagos admin template, with responsive cleanliness. Utilizing SCSS 7-1 tire folder structure.
+        .container
+          .row.g-4 
+            .col-xxl-3.col-lg-4.col-sm-6.slideInUp.wow 
+              .feature-box
+                .feature-icon 
+                  i(data-feather="bold")
+                h5 Bootstrap 5
+                p.mb-0.f-light Cloud ui is built with latest version of bootstrap 5
+            .col-xxl-3.col-lg-4.col-sm-6.slideInUp.wow 
+              .feature-box
+                .feature-icon 
+                  i(data-feather="code")
+                h5 Seamless Coding
+                p.mb-0.f-lightCSS very carefully and our code is W3C validated
+            .col-xxl-3.col-lg-4.col-sm-6.slideInUp.wow  
+              .feature-box
+                .feature-icon 
+                  i(data-feather="settings")
+                h5 Easy to Customize
+                p.mb-0.f-light Our Template is easy to do any required changes.
+            .col-xxl-3.col-lg-4.col-sm-6.slideInUp.wow  
+              .feature-box
+                .feature-icon 
+                  i(data-feather="layout")
+                h5 Lots of Table Example
+                p.mb-0.f-light We made sure that you get lots of table options to choose
+            .col-xxl-3.col-lg-4.col-sm-6.slideInUp.wow  
+              .feature-box
+                .feature-icon 
+                  i(data-feather="upload-cloud")
+                h5 Multiple File Uploads
+                p.mb-0.f-light  Option to upload more than one file at one time
+            .col-xxl-3.col-lg-4.col-sm-6.slideInUp.wow  
+              .feature-box
+                .feature-icon 
+                  i(data-feather="calendar")
+                h5 Calendar Design
+                p.mb-0.f-light We have included Calendar application with Material art 
+            .col-xxl-3.col-lg-4.col-sm-6.slideInUp.wow  
+              .feature-box
+                .feature-icon 
+                  i(data-feather="image")
+                h5 Gallery Options
+                p.mb-0.f-light Included gallery options for you to showcase products
+            .col-xxl-3.col-lg-4.col-sm-6.slideInUp.wow  
+              .feature-box
+                .feature-icon 
+                  i(data-feather="cpu")
+                h5 Editors
+                p.mb-0.f-light Options to select the editors that you are comfortable with
+            .col-xxl-3.col-lg-4.col-sm-6.slideInUp.wow  
+              .feature-box
+                .feature-icon 
+                  i(data-feather="sliders")
+                h5 Owl carousel
+                p.mb-0.f-light create a beautiful responsive carousel
+            .col-xxl-3.col-lg-4.col-sm-6.slideInUp.wow  
+              .feature-box
+                .feature-icon 
+                  i(data-feather="airplay")
+                h5 Fully responsive
+                p.mb-0.f-light 100% fully responsive layout, displaying well on any size.
+            .col-xxl-3.col-lg-4.col-sm-6.slideInUp.wow  
+              .feature-box
+                .feature-icon 
+                  i(data-feather="codepen")
+                h5 Data visualization
+                p.mb-0.f-light A lot of customized chart libraries
+            .col-xxl-3.col-lg-4.col-sm-6.slideInUp.wow  
+              .feature-box
+                .feature-icon 
+                  i(data-feather="help-circle")
+                h5 Support
+                p.mb-0.f-light We are always here as your support for any minor queries.
+            .col-xxl-3.col-lg-4.col-sm-6.slideInUp.wow  
+              .feature-box
+                .feature-icon 
+                  i(data-feather="aperture")
+                h5 Color templates
+                p.mb-0.f-light Dark and light templates available
+            .col-xxl-3.col-lg-4.col-sm-6.slideInUp.wow  
+              .feature-box
+                .feature-icon 
+                  i(data-feather="trash-2")
+                h5 Clean design
+                p.mb-0.f-light Our template with clean and attractive design
+            .col-xxl-3.col-lg-4.col-sm-6.slideInUp.wow  
+              .feature-box
+                .feature-icon 
+                  i(data-feather="droplet")
+                h5 3000s of icons
+                p.mb-0.f-light Over 3000+ icons to choose in our theme
+      section.faq-section.section-space#faq.overflow-hidden
+        .container-fluid
+          .title
+            h5.sub-title Popular & Sleek Design Assortment
+            h2 Opt for Sandbox, economize time and funds.
+            p We comes up with most creative and useful main general Purpose Dashboard Template
+        .container
+          .row.align-items-center.justify-content-center
+            .col-lg-4.col-12
+              .d-flex
+                .flex-shrink-0
+                  img.img-30.img-fluid(src="../assets/images/landing/faq/puzzle.png" alt="Education")
+                .flex-grow-1
+                  h3 Color and Font Variety Choices
+                  p.mb-0 Effortlessly modify colors and fonts, or select from available choices. 
+              .d-flex
+                .flex-shrink-0
+                  img.img-40.img-fluid(src="../assets/images/landing/faq/pen-tool.png" alt="Education")
+                .flex-grow-1
+                  h3 Impressive Attributes & Components
+                  p.mb-0 Loaded with captivating features and elements to craft attractive pages.
+
+              .d-flex
+                .flex-shrink-0
+                  img.img-30.img-fluid(src="../assets/images/landing/faq/pen-tool1.png" alt="Education")
+                .flex-grow-1
+                  h3 Contemporary Portfolio Arrangements
+                  p.mb-0 Easily generate and uphold a visually striking and influential portfolio.
+            .col-lg-8.col-12 
+              .faq-img 
+                img.img-fluid(src="../assets/images/landing/mi1.png" alt="faq")
+                .faq-bg   
+                  img.img-fluid(src="../assets/images/landing/faq/1.png" alt="") 
+      //footer start
+      footer#footer.landing-footer.section-space.light-bg
+        .container
+          .row
+            .col-12
+              .footer-contain
+                img.img-fluid(src="../assets/images/logo/logo_light.png" alt="")
+                h2 If you like our products, Please Rate Us
+                ul.star-rate
+                  li
+                    i.fa.fa-star.font-warning
+                  li
+                    i.fa.fa-star.font-warning
+                  li
+                    i.fa.fa-star.font-warning
+                  li
+                    i.fa.fa-star.font-warning 
+                  li  
+                    i.fa.fa-star.font-warning
+                .btn-footer
+                  a(class="btn btn-lg btn-primary" target="_blank" href="https://larathemes.pixelstrap.com/lagos/admin/default-dashboard" data-bs-original-title="" title="") Check Now
+                  a(class="btn btn-lg btn-secondary" target="_blank" href="https://www.pixelstrap.com/category/admin-templates" data-bs-original-title="" title="") Buy Now
+                  a(class="btn btn-lg btn-success" target="_blank" href="https://www.pixelstrap.com/category/admin-templates" data-bs-original-title="" title="") Our Portfolio
+      //footer end
+    include ../../components/landing-footer-files

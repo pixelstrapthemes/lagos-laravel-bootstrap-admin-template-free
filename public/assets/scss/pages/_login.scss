@@ -1,0 +1,273 @@
+/**=====================
+    3.29 Login CSS Start
+==========================**/
+
+.login-card {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+    background: url("../images/login/login_bg.jpg");
+    background-position: center;
+    padding: 30px 12px;
+
+    .logo {
+        display: block;
+        margin-bottom: 30px;
+        text-align: center;
+    }
+
+    .btn-showcase {
+        .btn {
+            line-height: 1;
+            padding: 5px 15px;
+            margin: 0;
+
+            & + .btn {
+                margin-left: 5px;
+            }
+
+            svg {
+                height: 16px;
+                vertical-align: bottom;
+            }
+        }
+    }
+    .role-btn {
+        display: flex;
+        gap: 10px;
+        .btn{
+            &:focus{
+                background-color: unset !important;
+                color:unset !important;
+            }
+        }
+    }
+
+    .login-main {
+        width: 450px;
+        padding: 40px;
+        border-radius: 10px;
+        box-shadow: 0 0 37px rgba(8, 21, 66, 0.05);
+        margin: 0 auto;
+        background-color: $white;
+
+        .theme-form {
+            .form-group {
+                .form-input {
+                    input {
+                        padding-right: 50px;
+                        [dir="rtl"] & {
+                            padding-right: 10px;
+                            padding-left: 50px;
+                        }
+                    }
+                }
+            }
+            .form-input{
+                .form-control{
+                    &.error{
+                        ~ .show-hide{ 
+                            top:37%;
+                            .show{
+                                &::before{
+                                    margin-top: 0px;
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+            h4 {
+                margin-bottom: 5px;
+            }
+
+            label {
+                font-size: 15px;
+                letter-spacing: 0.4px;
+                a {
+                    &.ms-2 {
+                        margin-right: 0 !important;
+                        margin-left: 5px !important;
+                    }
+                }
+            }
+
+            .checkbox label::before {
+                background-color: $card-body-color;
+                border: 1px dashed #dfdfdf;
+            }
+
+            .or {
+                position: relative;
+                text-align: center;
+
+                &:before {
+                    content: "";
+                    position: absolute;
+                    width: 34%;
+                    height: 2px;
+                    background-color: #f3f3ff;
+                    top: 7px;
+                    z-index: 0;
+                    right: 0;
+                }
+                &:after {
+                    content: "";
+                    position: absolute;
+                    width: 34%;
+                    height: 2px;
+                    background-color: #f3f3ff;
+                    top: 7px;
+                    z-index: 0;
+                    left: 0;
+                }
+                @media (max-width: 480px) {
+                    &::after {
+                        width: 30%;
+                    }
+                    &::before {
+                        width: 30%;
+                    }
+                }
+                @media (max-width: 340px) {
+                    &::after {
+                        width: 25%;
+                    }
+                    &::before {
+                        width: 25%;
+                    }
+                }
+            }
+
+            input {
+                background-color: #f3f3ff;
+                transition: all 0.3s ease;
+                border-color: var(--theme-default) !important;
+
+                &::-webkit-input-placeholder {
+                    color: $light-text;
+                }
+
+                &:hover,
+                &:focus {
+                    border: 1px dashed color.adjust($semi-dark, $lightness: 35%);
+                    box-shadow: none !important;
+                    transition: all 0.3s ease;
+                }
+            }
+
+            p {
+                margin-bottom: 25px;
+                font-size: 14px;
+                color: $dark-gray;
+                a {
+                    [dir="rtl"] & {
+                        margin-right: 0 !important;
+                        margin-left: 5px !important;
+                    }
+                }
+            }
+
+            .form-group {
+                margin-bottom: 10px;
+                position: relative;
+            }
+
+            .link {
+                position: absolute;
+                top: 10px;
+                right: 0;
+                [dir="rtl"] & {
+                    right: unset;
+                    left: 0;
+                }
+            }
+        }
+    }
+}
+
+.show-hide {
+    position: absolute;
+    top: 52px;
+    right: 20px;
+    transform: translateY(-50%);
+    [dir="rtl"] & {
+        right: unset;
+        left: 20px;
+    }
+
+    span {
+        cursor: pointer;
+        font-size: 13px;
+        color: var(--theme-default);
+
+        &.show {
+            &:before {
+                content: "";
+                display: inline-block;
+                background-image: url(../svg/eye-off.svg);
+                height: 17px;
+                width: 17px;
+                background-size: contain;
+                background-repeat: no-repeat;
+                margin-top: 11px;
+            }
+        }
+
+        &:before {
+            content: "";
+            display: inline-block;
+            background-image: url(../svg/eye.svg);
+            height: 17px;
+            width: 17px;
+            background-size: contain;
+            background-repeat: no-repeat;
+        }
+    }
+}
+
+.needs-validation {
+    .invalid-feedback {
+        color: $dark-gray;
+    }
+
+    .show-hide {
+        right: 30px;
+    }
+
+    .invalid-tooltip {
+        top: 10px;
+        right: 10px;
+    }
+}
+.login-social {
+    .btn-showcase {
+        display: flex;
+        width: 100%;
+        gap: 7px;
+        @media (max-width: 575px) {
+            flex-direction: column;
+        }
+        .btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 100%;
+            gap: 5px;
+            img {
+                height: 24px;
+                width: 24px;
+            }
+            &:hover {
+                color: $black !important;
+                background-color: unset;
+            }
+        }
+    }
+}
+
+/**=====================
+    3.29 Login CSS Ends
+==========================**/
